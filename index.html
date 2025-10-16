@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robert Ilcyn — Google Intern 2026</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Tailored fit for Google Security Engineering Intern and Technical Program Manager Intern (plus Student Researcher and Security Consultant Intern).">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="brand">RI<span>.</span></div>
+    <nav>
+      <a href="#looking">What I'm looking for</a>
+      <a href="#match">Why I'm a perfect match</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <div class="chip">
+        <img src="assets/google.svg" alt="Google" height="28">
+        I'm applying for Google Intern roles
+      </div>
+      <h1>Hi, I'm <span class="accent">Robert Ilcyn</span>.</h1>
+      <h1><span id="typer" aria-live="polite"></span></h1>
+      <p class="sub">I combine Python, systems thinking, and cross-functional leadership to ship useful, reliable, and secure technology—moving work from idea to measurable impact.</p>
+      <div class="cta">
+        <a class="btn primary" href="#match">See the fit</a>
+        <a class="btn" href="#looking">Open roles</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="assets/headshot.jpg" alt="Robert headshot">
+    </div>
+  </section>
+
+  <section id="looking" class="section reveal">
+    <div class="panel">
+      <h2>What I'm looking for</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>Security Engineering Intern</h3>
+          <p>Write Python to automate checks, wire logs to metrics, and help raise the reliability and security bar. I value code reviews, incident post-mortems, and thoughtful defenses over “checkbox security.”</p>
+        </article>
+        <article class="card">
+          <h3>Technical Program Manager Intern</h3>
+          <p>Own delivery across requirements → schedule → risks → stakeholder comms. I love clarifying scope, unblocking teams, and landing measurable outcomes.</p>
+        </article>
+        <article class="card">
+          <h3>Student Researcher / Security Consultant Intern</h3>
+          <p>Contribute to applied research or security consulting tasks with strong data habits, clear writing, and a builder’s mindset. I learn fast and document even faster.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="match" class="section reveal">
+    <div class="panel">
+      <h2>Why I'm a perfect match</h2>
+      <div class="grid two">
+        <article class="card">
+          <h3>Ship with Metrics & Automation (Python)</h3>
+          <p>At <strong>Johnson &amp; Johnson MedTech</strong>, I built KPI dashboards and automated reporting for leadership (e.g., time-to-detect, MTTA, false positives). Evidence over opinions—tests, metrics, clear thresholds.</p>
+        </article>
+        <article class="card">
+          <h3>Hands-on with Data & Code</h3>
+          <p>I code in <strong>Python</strong>; work with APIs/JSON and SQL; build small ETL-style pipelines and analyzers. I design and deploy my own sites, practicing secure-by-default habits.</p>
+        </article>
+        <article class="card">
+          <h3>Systems & Network Mindset</h3>
+          <p>Two years at <strong>T-Mobile</strong> honed practical troubleshooting (TCP/IP behavior, DNS/NAT issues, device onboarding). With <strong>UniView</strong> (Verizon Smart Campus winner), I scoped sensor data flows, reliability, and privacy trade-offs; presented to Verizon execs.</p>
+        </article>
+        <article class="card">
+          <h3>Lead Cross-Functional Delivery</h3>
+          <p>Co-directed a 100+ person retreat (budget, logistics, risk/comms across 15+ leaders). Founded the IISE Case Competition. At J&amp;J, supported migration to SAP Signavio and delivered dashboards used by stakeholders.</p>
+        </article>
+        <article class="card">
+          <h3>Security Foundations — Growing Depth</h3>
+          <p>Applied auth/session basics to my sites; scripted checks/automation; run structured post-mortems. Interested in IR and threat modeling; comfortable integrating with a SIEM (e.g., Splunk) and iterating with metrics.</p>
+        </article>
+        <article class="card">
+          <h3>Toolkit Snapshot</h3>
+          <p><strong>Languages/Tools:</strong> Python, pandas, matplotlib; Excel, Tableau, Power BI; HTML/CSS/JS (basics).<br>
+             <strong>PM/TPM:</strong> requirements → schedule → risks → stakeholder comms; translate technical trade-offs.<br>
+             <strong>Ops/Sec:</strong> networking fundamentals, logging/metrics habits, automation-first mindset.</p>
+        </article>
+      </div>
+      <div class="panel" style="margin-top:16px">
+        <h3>Example intern project I could own</h3>
+        <p><strong>Signal-to-Noise Reducer for Security Alerts</strong> — a small framework that ingests auth/network logs, learns baseline patterns, and highlights anomalies (e.g., repeated failed logins, unusual geo/device combos). Output to a SIEM and dashboard KPIs like alert precision/recall, time-to-detect, and time-to-action.</p>
+        <ul class="pills">
+          <li>Python</li><li>APIs/JSON</li><li>SIEM integration</li><li>TCP/IP fundamentals</li><li>Incident response</li><li>Metrics/KPIs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section reveal">
+    <div class="panel">
+      <h2>Let’s talk</h2>
+      <p>Interested in how I can help Google ship reliable, secure systems faster? I’d love to chat.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:rilcyn@gmail.com">Email me</a>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/robert-ilcyn-980b7b218">LinkedIn</a>
+        <a class="btn" href="Robert%20Ilcyn%20Resume.pdf">Resume (PDF)</a>
+        <a class="btn" href="Yellow%20Belt%20Certificate_Robert_Aug_2025.pdf">Lean Six Sigma Cert</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">© <span id="year"></span> Robert Ilcyn — Built with HTML, CSS, and vanilla JS.</div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
